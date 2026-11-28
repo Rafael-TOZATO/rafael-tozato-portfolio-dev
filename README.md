@@ -1,6 +1,7 @@
 <div align="center">
   <!-- Banner principal do repositório -->
-  <img src="banner-portfolio.jpg" alt="Rafael Tozato - Software Engineering & Artificial Intelligence" width="100%">
+  <img src="1795836704576.gif" alt="Rafael Tozato - Software Engineering & Artificial Intelligence" width="100%">
+</div>
   
   <br><br>
 

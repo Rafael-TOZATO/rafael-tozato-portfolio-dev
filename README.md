@@ -1,63 +1,42 @@
-<div align="center">
-  <!-- Banner principal do repositório -->
-  <img src="1795836704576.gif" alt="Rafael Tozato - Software Engineering & Artificial Intelligence" width="100%">
-</div>
-  
-  <br><br>
+<p align="center">
+  <img src="1795839065296.gif" alt="Criando um E-book com ChatGPT e Midjourney — Ideias + IA em Forma de Conhecimento" title="Criando um E-book com ChatGPT e Midjourney — Ideias + IA em Forma de Conhecimento" width="100%">
+</p>
 
-  <h1>🚀 Rafael Tozato | Portfólio Profissional</h1>
-  <p><b>Engenheiro de Software & Especialista em Engenharia 4.0, Automação, BI e IA</b></p>
-  <p>Hub central e ecossistema de aplicações focados em transformar código e inteligência em soluções de alto impacto.</p>
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/ChatGPT-Reda%C3%A7%C3%A3o%20%26%20Prompts-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+  <img src="https://img.shields.io/badge/Midjourney-Design%20Visual-0F172A?style=for-the-badge" alt="Midjourney">
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Versionamento-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git e GitHub">
+  <img src="https://img.shields.io/badge/Branch%20Protection-Ativo-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="Branch Protection Ativo">
+</p>
 
-<br>
-
-## 📄 Retrospectiva Profissional & Trajetória
-<div align="center">
-  <h3>"Da Bancada à Engenharia 4.0"</h3>
-  <p>Confira o material em PDF com a trajetória completa, marcos de carreira, governança e ecossistema técnico.</p>
-
-  <a href="Carrossel_Retrospectiva_GitHub_Rafael_Tozato.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/Acessar_PDF-Retrospectiva_Profissional-007ACC?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Ver PDF Retrospectiva">
-  </a>
-</div>
-
-## 🛠️ Stack Tecnológica & Ecossistema
-<div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-  <br><br>
-  <a href="https://github.com/Rafael-TOZATO/rafael-tozato-portfolio-dev/actions/workflows/quality-gate.yml"><img src="https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/rafael-tozato-portfolio-dev/quality-gate.yml?branch=main&label=Quality%20Gate" alt="Status do Quality Gate"></a>
-  <a href="https://github.com/Rafael-TOZATO/rafael-tozato-portfolio-dev/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/rafael-tozato-portfolio-dev/codeql.yml?branch=main&label=CodeQL" alt="Status do CodeQL"></a>
-  <a href="https://github.com/Rafael-TOZATO/rafael-tozato-portfolio-dev/actions/workflows/dependency-review.yml"><img src="https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/rafael-tozato-portfolio-dev/dependency-review.yml?branch=main&label=Dependency%20Review" alt="Status do Dependency Review"></a>
-</div>
+# criando-um-ebook-chatgpt-midjourney
 
 ## 📌 Sobre o Projeto
-Este repositório (`rafael-tozato-portfolio-dev`) contém a aplicação principal do meu portfólio web, projetada com design dark/cyan, navegação fluida, métricas, projetos em destaque, certificações e curadoria de conteúdos técnicos.
 
-## 🛡️ Governança 4.0 — Segurança e Qualidade
+Projeto de criação de e-book utilizando Inteligência Artificial generativa por meio de integração entre **ChatGPT** e **Midjourney**, focado em engenharia de prompt, estruturação de conteúdo e design visual avançado.
 
-Este repositório adota controles automatizados de Governança 4.0 para assegurar integridade dos artefatos e do código, rastreabilidade das alterações, gestão de dependências e prevenção de exposição de credenciais. Os controles são aplicados conforme a natureza técnica e os componentes efetivamente mantidos no projeto.
+## 🗂️ Categorias e Frentes do Projeto
 
-- **Quality Gate:** validação automatizada do escopo do repositório, incluindo verificações de integridade, testes, análise estática, tipagem ou build quando aplicáveis.
-- **Segurança de segredos:** varredura do histórico Git com Gitleaks Action v3.0.0.
-- **SAST:** análise com GitHub CodeQL para linguagens suportadas e presentes no código-fonte.
-- **Dependências:** monitoramento automatizado e revisão de vulnerabilidades conforme os manifests e lockfiles existentes.
-- **Menor privilégio:** permissões mínimas nos workflows e checkout sem persistência desnecessária de credenciais.
-- **Rastreabilidade:** commits, execuções e resultados dos controles permanecem registrados no GitHub Actions.
+* **Engenharia de Prompt:** formulação, refinamento e iteração de instruções para extração de respostas consistentes.
+* **Estruturação de Conteúdo:** organização lógica da narrativa, tópicos e capítulos do material editorial.
+* **Design Visual:** concepção de estética e peças visuais alinhadas ao tema do e-book.
 
-<div align="center">
+## 🛠️ Ferramentas e Fluxo de Produção
 
-[![Quality Gate](https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/rafael-tozato-portfolio-dev/quality-gate.yml?branch=main&label=Quality%20Gate)](https://github.com/Rafael-TOZATO/rafael-tozato-portfolio-dev/actions/workflows/quality-gate.yml)
-[![Gitleaks](https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/rafael-tozato-portfolio-dev/gitleaks.yml?branch=main&label=Gitleaks)](https://github.com/Rafael-TOZATO/rafael-tozato-portfolio-dev/actions/workflows/gitleaks.yml)
-[![CodeQL](https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/rafael-tozato-portfolio-dev/codeql.yml?branch=main&label=CodeQL)](https://github.com/Rafael-TOZATO/rafael-tozato-portfolio-dev/actions/workflows/codeql.yml)
-[![Dependency Review](https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/rafael-tozato-portfolio-dev/dependency-review.yml?branch=main&label=Dependency%20Review)](https://github.com/Rafael-TOZATO/rafael-tozato-portfolio-dev/actions/workflows/dependency-review.yml)
+* **ChatGPT:** apoio à ideação, estruturação de conteúdo e engenharia de prompt.
+* **Midjourney:** geração e exploração de elementos visuais do projeto.
+* **Git e GitHub:** versionamento e manutenção dos artefatos do repositório.
 
-</div>
+## 🛡️ Governança e Qualidade
+
+* **Integridade do Repositório:** proteção de branch ativa para preservar a estabilidade da base principal e o histórico das alterações.
+
+---
+
+<p align="center">
+  <b>Rafael Ornelas Tozato</b><br>
+  Engenharia Química | Garantia da Qualidade | Governança 4.0
+</p>
 
 ## 📬 CONTATOS E PERFIS
 
@@ -83,3 +62,4 @@ Este repositório adota controles automatizados de Governança 4.0 para assegura
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
+  

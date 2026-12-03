@@ -108,7 +108,7 @@ const projects: Project[] = [
 ]
 
 const quickLinks = [
-  { label: 'Currículo executivo', href: 'https://github.com/Rafael-TOZATO/curriculo-profissional', kind: 'primary' },
+  { label: 'Currículo executivo', href: 'https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Curriculo_Rafael_Ornelas_Tozato_Executivo.pdf', kind: 'primary' },
   { label: 'Tozato AI Core', href: 'https://tozato-ai-core.vercel.app/', kind: 'primary' },
   { label: 'GitHub', href: 'https://github.com/Rafael-TOZATO', kind: 'secondary' },
 ]

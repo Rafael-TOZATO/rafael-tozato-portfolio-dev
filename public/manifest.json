@@ -1,0 +1,11 @@
+{
+  "name": "Rafael Tozato | Hub Profissional",
+  "short_name": "RT Hub",
+  "description": "Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#071114",
+  "theme_color": "#071114"
+}

@@ -49,6 +49,7 @@ const projects: Project[] = [
     title: 'Aurora BI',
     description: 'Projeto de Business Intelligence com foco em exploração analítica e comunicação visual de indicadores. Integra a frente de dashboards web e análise orientada a dados.',
     github: 'https://github.com/Rafael-TOZATO/aurora-bi-dio',
+    demo: 'https://aurora-bi-dio.lovable.app',
     tags: ['BI', 'Dashboards', 'Indicadores', 'Analytics'],
     featured: true,
   },

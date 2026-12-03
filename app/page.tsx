@@ -4,6 +4,7 @@ type Project = {
   description: string
   github?: string
   demo?: string
+  demoLabel?: string
   tags: string[]
   featured?: boolean
 }
@@ -31,8 +32,17 @@ const projects: Project[] = [
     title: 'Atlas Sales Intelligence',
     description: 'Frente de inteligência comercial orientada a dados, organização de informações e apoio analítico à tomada de decisão. Apresentada como iniciativa do ecossistema profissional Agensi.io.',
     demo: 'https://www.agensi.io/creators/rafael-ornelas-tozato',
+    demoLabel: 'Perfil do criador',
     tags: ['Sales Intelligence', 'Dados', 'IA aplicada', 'Agensi.io'],
     featured: true,
+  },
+  {
+    category: 'AUTOMAÇÃO · AGENTES & WORKFLOWS',
+    title: 'Skills & Automações Agensi.io',
+    description: 'Frente de criação e organização de skills e automações para agentes e fluxos de trabalho, integrada ao perfil profissional no ecossistema Agensi.io.',
+    demo: 'https://www.agensi.io/creators/rafael-ornelas-tozato',
+    demoLabel: 'Perfil Agensi.io',
+    tags: ['Skills', 'Automações', 'Agentes', 'Agensi.io'],
   },
   {
     category: 'BUSINESS INTELLIGENCE · DASHBOARDS',
@@ -136,7 +146,7 @@ function ProjectCard({ project }: { project: Project }) {
         <div className="tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
         <div className="project-actions">
           {project.github && <a href={project.github} target="_blank" rel="noreferrer">Repositório <span aria-hidden="true">↗</span></a>}
-          {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">Acessar projeto <span aria-hidden="true">↗</span></a>}
+          {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">{project.demoLabel ?? 'Acessar projeto'} <span aria-hidden="true">↗</span></a>}
         </div>
       </div>
     </article>

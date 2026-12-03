@@ -1,47 +1,142 @@
 type Project = {
-  number: string
   category: string
   title: string
   description: string
-  github: string
+  github?: string
+  demo?: string
   tags: string[]
+  featured?: boolean
 }
 
 const projects: Project[] = [
-  { number: '01', category: 'IA & ECOSSISTEMA', title: 'tozato-ai-core', description: 'Núcleo do ecossistema de aplicações e soluções inteligentes Tozato AI.', github: 'https://github.com/Rafael-TOZATO/tozato-ai-core', tags: ['IA', 'Next.js', 'Ecossistema'] },
-  { number: '02', category: 'ENGENHARIA DE DADOS', title: 'pipeline-pagamentos', description: 'Pipeline de pagamentos em tempo real com CDC, Kafka, Flink SQL e detecção de fraude.', github: 'https://github.com/Rafael-TOZATO/pipeline-pagamentos', tags: ['CDC', 'Kafka', 'Flink SQL'] },
-  { number: '03', category: 'IA & CARREIRA', title: 'ats-resume-generator-dio', description: 'Aplicação web para análise inteligente de currículos e otimização para sistemas ATS.', github: 'https://github.com/Rafael-TOZATO/ats-resume-generator-dio', tags: ['IA', 'ATS', 'React'] },
-  { number: '04', category: 'AUTOMAÇÃO INTELIGENTE', title: 'n8n-cobrancas-inteligentes', description: 'Automação financeira com n8n, Google Sheets e Gmail.', github: 'https://github.com/Rafael-TOZATO/n8n-cobrancas-inteligentes', tags: ['n8n', 'Workflows', 'Fintech'] },
-  { number: '05', category: 'DADOS & BI', title: 'dashboard-analitico-financeiro-dio', description: 'Painel executivo interativo para acompanhamento de indicadores financeiros.', github: 'https://github.com/Rafael-TOZATO/dashboard-analitico-financeiro-dio', tags: ['Power BI', 'React', 'Finanças'] },
-  { number: '06', category: 'IBM • IA & CLOUD', title: 'bootcamp-ibm-bob-ia-empresarial', description: 'Trilha de capacitação e projetos em IA empresarial, dados e cloud IBM.', github: 'https://github.com/Rafael-TOZATO/bootcamp-ibm-bob-ia-empresarial', tags: ['IBM', 'IA', 'Cloud'] },
-  { number: '07', category: 'GRAFOS & RECOMENDAÇÃO', title: 'recomendacao-musicas-neo4j', description: 'Sistema de recomendação musical com modelagem de relações em grafos Neo4j.', github: 'https://github.com/Rafael-TOZATO/recomendacao-musicas-neo4j', tags: ['Neo4j', 'Cypher', 'Grafos'] },
-  { number: '08', category: 'BUSINESS INTELLIGENCE', title: 'power_bi_analyst', description: 'Projetos práticos de transformação, modelagem de dados e relatórios analíticos.', github: 'https://github.com/Rafael-TOZATO/power_bi_analyst', tags: ['Power BI', 'Power Query', 'DAX'] },
-  { number: '09', category: 'GOVERNANÇA & INDÚSTRIA 4.0', title: 'governanca-qualidade-4.0', description: 'Materiais técnicos sobre qualidade preditiva, governança e automação industrial.', github: 'https://github.com/Rafael-TOZATO/governanca-qualidade-4.0', tags: ['Governança', 'Qualidade', 'Indústria 4.0'] },
-  { number: '10', category: 'DADOS & VENDAS', title: 'analise-de-vendas-financials-power-bi', description: 'Relatório gerencial de vendas com navegação interativa e indicadores financeiros.', github: 'https://github.com/Rafael-TOZATO/analise-de-vendas-financials-power-bi', tags: ['Power BI', 'DAX', 'Vendas'] },
-  { number: '11', category: 'MODELAGEM DIMENSIONAL', title: 'projeto-financial-sample-powerbi', description: 'Modelagem Star Schema, transformação com Power Query e calendário DAX.', github: 'https://github.com/Rafael-TOZATO/projeto-financial-sample-powerbi', tags: ['Power BI', 'Star Schema', 'DAX'] },
-  { number: '12', category: 'NEO4J & CERTIFICAÇÃO', title: 'neo4j-certified-professional', description: 'Estudo de bancos de grafos, consultas Cypher e documentação de certificação.', github: 'https://github.com/Rafael-TOZATO/neo4j-certified-professional', tags: ['Neo4j', 'Cypher', 'GraphAcademy'] },
+  {
+    category: 'GOVERNANÇA 4.0 · QUALIDADE INDUSTRIAL',
+    title: 'Governança da Qualidade 4.0',
+    description: 'Base técnico-executiva para qualidade preditiva, governança de processos e transformação industrial. Integra controles de integridade, rastreabilidade, análise estática e automação de verificações.',
+    github: 'https://github.com/Rafael-TOZATO/governanca-qualidade-4.0',
+    tags: ['QA / ISO 9001', 'Governança 4.0', 'Quality Gates', 'Indústria 4.0'],
+    featured: true,
+  },
+  {
+    category: 'IA · ENGENHARIA DE SOFTWARE',
+    title: 'Tozato AI Core',
+    description: 'Hub integrado de engenharia de software, validações técnicas, métricas de qualidade e assistente de IA. Arquitetura híbrida com Next.js, TypeScript, implantação Edge e inferência local via Ollama.',
+    github: 'https://github.com/Rafael-TOZATO/tozato-ai-core',
+    demo: 'https://tozato-ai-core.vercel.app/',
+    tags: ['Next.js', 'TypeScript', 'Ollama', 'Privacy-first'],
+    featured: true,
+  },
+  {
+    category: 'INTELIGÊNCIA COMERCIAL · DADOS',
+    title: 'Atlas Sales Intelligence',
+    description: 'Frente de inteligência comercial orientada a dados, organização de informações e apoio analítico à tomada de decisão. Apresentada como iniciativa do ecossistema profissional Agensi.io.',
+    demo: 'https://www.agensi.io/creators/rafael-ornelas-tozato',
+    tags: ['Sales Intelligence', 'Dados', 'IA aplicada', 'Agensi.io'],
+    featured: true,
+  },
+  {
+    category: 'BUSINESS INTELLIGENCE · DASHBOARDS',
+    title: 'Aurora BI',
+    description: 'Projeto de Business Intelligence com foco em exploração analítica e comunicação visual de indicadores. Integra a frente de dashboards web e análise orientada a dados.',
+    github: 'https://github.com/Rafael-TOZATO/aurora-bi-dio',
+    tags: ['BI', 'Dashboards', 'Indicadores', 'Analytics'],
+    featured: true,
+  },
+  {
+    category: 'ENGENHARIA DE DADOS · STREAMING',
+    title: 'Pipeline de Pagamentos',
+    description: 'Fluxo de dados em tempo real: PostgreSQL/Neon, captura de mudanças com Debezium, tópicos Avro e processamento com Flink SQL para enriquecimento e análise de fraude. Inclui Quality Gate e controles de segurança do repositório.',
+    github: 'https://github.com/Rafael-TOZATO/pipeline-pagamentos',
+    tags: ['CDC', 'Debezium', 'Kafka', 'Flink SQL'],
+  },
+  {
+    category: 'AUTOMAÇÃO · PROCESSOS',
+    title: 'Cobranças Inteligentes',
+    description: 'Workflow n8n que consulta faturas no Google Sheets, aplica regras de elegibilidade, prepara mensagens HTML, envia pelo Gmail e registra o processamento. Documenta controles de idempotência e homologação.',
+    github: 'https://github.com/Rafael-TOZATO/n8n-cobrancas-inteligentes',
+    tags: ['n8n', 'Google Sheets', 'Gmail', 'Automação'],
+  },
+  {
+    category: 'BUSINESS INTELLIGENCE · FINANÇAS',
+    title: 'Dashboard Analítico Financeiro',
+    description: 'Painel executivo interativo para leitura de indicadores financeiros e apoio ao acompanhamento gerencial.',
+    github: 'https://github.com/Rafael-TOZATO/dashboard-analitico-financeiro-dio',
+    tags: ['Power BI', 'Indicadores', 'Finanças'],
+  },
+  {
+    category: 'BUSINESS INTELLIGENCE · VENDAS',
+    title: 'Análise de Vendas & Financials',
+    description: 'Relatório gerencial com navegação interativa, indicadores financeiros e exploração de desempenho comercial.',
+    github: 'https://github.com/Rafael-TOZATO/analise-de-vendas-financials-power-bi',
+    tags: ['Power BI', 'DAX', 'Vendas'],
+  },
+  {
+    category: 'MODELAGEM · DADOS',
+    title: 'Financial Sample · Star Schema',
+    description: 'Modelagem dimensional com Star Schema, transformação de dados em Power Query e calendário analítico com DAX.',
+    github: 'https://github.com/Rafael-TOZATO/projeto-financial-sample-powerbi',
+    tags: ['Star Schema', 'Power Query', 'DAX'],
+  },
+  {
+    category: 'IA APLICADA · PRODUTIVIDADE',
+    title: 'ATS Resume Generator',
+    description: 'Aplicação web de análise de currículos e apoio à otimização de conteúdo para sistemas de triagem ATS.',
+    github: 'https://github.com/Rafael-TOZATO/ats-resume-generator-dio',
+    tags: ['IA', 'ATS', 'Aplicação Web'],
+  },
+  {
+    category: 'ENGENHARIA DE SOFTWARE · JAVA',
+    title: 'Design Patterns · Java & Spring',
+    description: 'Laboratórios de padrões GoF e aplicação de conceitos de projeto com Java, Spring Framework e Spring Boot.',
+    github: 'https://github.com/Rafael-TOZATO/lab-padroes-projeto-java-spring',
+    tags: ['Java', 'Spring', 'Padrões GoF'],
+  },
+  {
+    category: 'DADOS · GRAFOS',
+    title: 'Recomendação com Neo4j',
+    description: 'Sistema de recomendação baseado em modelagem de relacionamentos em grafos e consultas Cypher.',
+    github: 'https://github.com/Rafael-TOZATO/recomendacao-musicas-neo4j',
+    tags: ['Neo4j', 'Cypher', 'Grafos'],
+  },
+  {
+    category: 'GEODADOS · APLICAÇÕES WEB',
+    title: 'Geo Explorer',
+    description: 'Aplicação web para exploração geográfica e apresentação de informações espaciais.',
+    github: 'https://github.com/Rafael-TOZATO/geo-explorer',
+    tags: ['Web', 'Geodados', 'Exploração'],
+  },
+]
+
+const quickLinks = [
+  { label: 'Currículo executivo', href: 'https://github.com/Rafael-TOZATO/curriculo-profissional', kind: 'primary' },
+  { label: 'Tozato AI Core', href: 'https://tozato-ai-core.vercel.app/', kind: 'primary' },
+  { label: 'GitHub', href: 'https://github.com/Rafael-TOZATO', kind: 'secondary' },
 ]
 
 const channels = [
-  { label: 'App Ecosystem / Dev Hub', href: 'https://tozato-ai-core.vercel.app' },
-  { label: 'GitHub', href: 'https://github.com/Rafael-TOZATO' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/rafaeltozato81' },
-  { label: 'Microsoft Learn', href: 'https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209' },
+  { label: 'Agensi.io', href: 'https://www.agensi.io/creators/rafael-ornelas-tozato' },
   { label: 'Medium', href: 'https://medium.com/@ornelas.tozato' },
+  { label: 'DEV Community', href: 'https://dev.to/rafaeltozato' },
+  { label: 'Microsoft Learn', href: 'https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209' },
+  { label: 'E-mail', href: 'mailto:ornelas.tozato@gmail.com' },
 ]
 
 function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="project-card">
-      <div className="project-banner" aria-hidden="true"><span>{project.category}</span></div>
+    <article className={`project-card${project.featured ? ' project-card-featured' : ''}`}>
+      <div className="project-banner" aria-hidden="true">
+        <span>{project.category}</span>
+        <span className="project-mark">RT / 4.0</span>
+      </div>
       <div className="project-card-content">
-        <span className="project-number">{project.number}</span>
         <p className="eyebrow">{project.category}</p>
         <h3>{project.title}</h3>
-        <p>{project.description}</p>
+        <p className="project-description">{project.description}</p>
         <div className="tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
         <div className="project-actions">
-          <a href={project.github} target="_blank" rel="noreferrer">Ver Código no GitHub <span aria-hidden="true">↗</span></a>
+          {project.github && <a href={project.github} target="_blank" rel="noreferrer">Repositório <span aria-hidden="true">↗</span></a>}
+          {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">Acessar projeto <span aria-hidden="true">↗</span></a>}
         </div>
       </div>
     </article>
@@ -49,11 +144,62 @@ function ProjectCard({ project }: { project: Project }) {
 }
 
 export default function Page() {
-  return <main className="site-shell">
-    <header className="site-header"><a className="brand" href="#inicio" aria-label="Ir para o início"><strong>RT</strong><span>PORTFÓLIO / 2026</span></a><nav aria-label="Navegação principal"><a href="#perfil">Perfil profissional</a><a href="#projetos">Explorar projetos</a></nav></header>
-    <section id="inicio" className="hero"><p className="eyebrow">HUB DE PROJETOS</p><h1>Olá, eu sou<br /><em>Rafael.</em></h1><p className="hero-copy">Engenheiro de Software focado em Desenvolvimento Web &amp; IA. Este é o meu espaço para compartilhar soluções que unem código, estratégia e impacto.</p><p className="availability">DISPONÍVEL PARA NOVOS PROJETOS</p></section>
-    <section id="perfil" className="profile-section"><p className="eyebrow">PERFIL PROFISSIONAL</p><h2>Currículo &amp; governança</h2><p>Conheça minha trajetória, competências e os princípios que orientam meu trabalho em Engenharia de Software, Desenvolvimento Web e Inteligência Artificial.</p><a className="text-link" href="https://github.com/Rafael-TOZATO/curriculo-profissional" target="_blank" rel="noreferrer">Ver currículo e perfil ↗</a></section>
-    <section id="projetos" className="projects-section"><div className="section-heading"><div><p className="eyebrow">ECOSSISTEMA DE PROJETOS</p><h2>Projetos em foco</h2></div><span>Curadoria / 2026</span></div><div className="project-grid featured-grid">{projects.map((project) => <ProjectCard key={project.number} project={project} />)}</div></section>
-    <footer className="site-footer"><div className="footer-intro"><p className="eyebrow">CONECTE-SE</p><h2>Canais oficiais</h2></div><nav className="footer-links" aria-label="Canais oficiais">{channels.map((channel) => <a key={channel.label} href={channel.href} target="_blank" rel="noreferrer">{channel.label}<span aria-hidden="true">↗</span></a>)}</nav><p className="copyright">© 2026 Rafael Ornelas Tozato</p></footer>
-  </main>
+  return (
+    <main className="site-shell">
+      <header className="site-header">
+        <a className="brand" href="#inicio" aria-label="Ir para o início">
+          <strong>RT</strong><span>RAFAEL TOZATO / HUB PROFISSIONAL</span>
+        </a>
+        <nav aria-label="Navegação principal">
+          <a href="#perfil">Perfil</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </header>
+
+      <section id="inicio" className="hero">
+        <div className="hero-orbit" aria-hidden="true"><span /><span /><span /></div>
+        <p className="eyebrow">HUB DE PROJETOS · QUALIDADE & ENGENHARIA 4.0</p>
+        <h1>Da qualidade<br />à <em>inteligência.</em></h1>
+        <p className="hero-copy">Rafael Ornelas Tozato. Experiência em Qualidade Industrial e P&amp;D aplicada à evolução para Garantia da Qualidade, Governança 4.0, Engenharia de Software, Dados e Inteligência Artificial.</p>
+        <div className="hero-actions" aria-label="Acessos rápidos">
+          {quickLinks.map((link) => (
+            <a key={link.label} className={`quick-link quick-link-${link.kind}`} href={link.href} target="_blank" rel="noreferrer">
+              {link.label}<span aria-hidden="true">↗</span>
+            </a>
+          ))}
+        </div>
+        <p className="availability"><span className="status-dot" /> QUALIDADE INDUSTRIAL · SOFTWARE · DADOS · IA APLICADA</p>
+      </section>
+
+      <section id="perfil" className="profile-section">
+        <p className="eyebrow">PERFIL PROFISSIONAL</p>
+        <h2>Experiência industrial.<br /><em>Visão digital.</em></h2>
+        <p>Atuação construída em Controle de Qualidade e Pesquisa &amp; Desenvolvimento, direcionada à estruturação de sistemas de gestão, governança de processos e uso de tecnologia para elevar rastreabilidade, consistência e capacidade analítica.</p>
+        <div className="profile-pillars">
+          <div><span>01 / QUALIDADE</span><strong>Garantia da Qualidade</strong><small>Processos, conformidade, análise crítica e melhoria contínua.</small></div>
+          <div><span>02 / GOVERNANÇA</span><strong>Governança 4.0</strong><small>Rastreabilidade, integridade, controles e gestão baseada em evidências.</small></div>
+          <div><span>03 / TECNOLOGIA</span><strong>Engenharia, Dados &amp; IA</strong><small>Automação, aplicações web, BI e inteligência artificial aplicada.</small></div>
+        </div>
+        <a className="text-link" href="https://github.com/Rafael-TOZATO/curriculo-profissional" target="_blank" rel="noreferrer">Acessar currículo e trajetória profissional ↗</a>
+      </section>
+
+      <section id="projetos" className="projects-section">
+        <div className="section-heading">
+          <div><p className="eyebrow">ECOSSISTEMA DE PROJETOS</p><h2>Projetos em foco</h2></div>
+          <span>Curadoria técnica / 2026</span>
+        </div>
+        <p className="section-intro">Projetos selecionados por relevância técnica e aderência às frentes de qualidade, governança, desenvolvimento, automação, dados e IA.</p>
+        <div className="project-grid featured-grid">{projects.map((project) => <ProjectCard key={project.title} project={project} />)}</div>
+      </section>
+
+      <footer id="contato" className="site-footer">
+        <div className="footer-intro"><p className="eyebrow">CONTATOS E PERFIS</p><h2>Conexões profissionais</h2></div>
+        <nav className="footer-links" aria-label="Canais oficiais">
+          {channels.map((channel) => <a key={channel.label} href={channel.href} target={channel.href.startsWith('mailto:') ? undefined : '_blank'} rel={channel.href.startsWith('mailto:') ? undefined : 'noreferrer'}>{channel.label}<span aria-hidden="true">↗</span></a>)}
+        </nav>
+        <p className="copyright">© 2026 Rafael Ornelas Tozato · Qualidade Industrial, Governança 4.0, Engenharia de Software, Dados e IA.</p>
+      </footer>
+    </main>
+  )
 }

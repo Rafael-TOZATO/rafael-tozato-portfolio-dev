@@ -22,7 +22,7 @@ Hub central de projetos, aplicações e entregas profissionais. A curadoria cone
 | Governança da Qualidade 4.0 | Qualidade preditiva, governança de processos, integridade, rastreabilidade e Quality Gates | [Repositório](https://github.com/Rafael-TOZATO/governanca-qualidade-4.0) |
 | Tozato AI Core | Hub de engenharia, validações técnicas e assistente com arquitetura híbrida Next.js, TypeScript e inferência local Ollama | [Repositório](https://github.com/Rafael-TOZATO/tozato-ai-core) · [Aplicação](https://tozato-ai-core.vercel.app/) |
 | Atlas Sales Intelligence | Inteligência comercial orientada a dados e apoio analítico à tomada de decisão, no ecossistema Agensi.io | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| Aurora BI | Exploração analítica, dashboards e comunicação visual de indicadores | [Repositório](https://github.com/Rafael-TOZATO/aurora-bi-dio) |
+| Aurora BI | Exploração analítica, dashboards e comunicação visual de indicadores | [Repositório](https://github.com/Rafael-TOZATO/aurora-bi-dio) · [Demo](https://aurora-bi-dio.lovable.app) |
 | Pipeline de Pagamentos | PostgreSQL/Neon, CDC com Debezium, Avro, Kafka e Flink SQL para processamento e análise de fraude | [Repositório](https://github.com/Rafael-TOZATO/pipeline-pagamentos) |
 | Cobranças Inteligentes | Workflow n8n com Google Sheets, regras de elegibilidade, Gmail e atualização de status | [Repositório](https://github.com/Rafael-TOZATO/n8n-cobrancas-inteligentes) |
 | Dashboard Analítico Financeiro | Painel executivo para indicadores financeiros | [Repositório](https://github.com/Rafael-TOZATO/dashboard-analitico-financeiro-dio) |

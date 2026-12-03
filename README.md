@@ -1,64 +1,56 @@
 <p align="center">
-  <img src="1795836704576.gif" alt="Criando um E-book com ChatGPT e Midjourney — Ideias + IA em Forma de Conhecimento" title="Criando um E-book com ChatGPT e Midjourney — Ideias + IA em Forma de Conhecimento" width="100%">
+  <img src="https://raw.githubusercontent.com/Rafael-TOZATO/h-folio/main/1796274387476.gif" alt="Rafael Tozato — Hub Profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados e IA" width="100%">
 </p>
+
+<h1 align="center">Rafael Tozato | Hub Profissional</h1>
+<p align="center"><strong>Garantia da Qualidade · Qualidade Industrial 4.0 · Governança 4.0 · Engenharia de Software · Dados · IA aplicada</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ChatGPT-Reda%C3%A7%C3%A3o%20%26%20Prompts-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
-  <img src="https://img.shields.io/badge/Midjourney-Design%20Visual-0F172A?style=for-the-badge" alt="Midjourney">
-  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Versionamento-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git e GitHub">
-  <img src="https://img.shields.io/badge/Branch%20Protection-Ativo-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="Branch Protection Ativo">
+  <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Acessar%20Hub-Rafael%20Tozato-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar hub profissional"></a>
+  <a href="https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Curriculo_Rafael_Ornelas_Tozato_Executivo.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20PDF-1E6B3A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo executivo em PDF"></a>
+  <a href="https://github.com/Rafael-TOZATO"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
-# criando-um-ebook-chatgpt-midjourney
+## Visão geral
 
-## 📌 Sobre o Projeto
+Hub central de projetos, aplicações e entregas profissionais. A curadoria conecta a experiência em Controle de Qualidade e P&D à transição para Garantia da Qualidade, Qualidade 4.0, Governança 4.0, Engenharia de Software, Dados, Business Intelligence e Inteligência Artificial aplicada.
 
-Projeto de criação de e-book utilizando Inteligência Artificial generativa por meio de integração entre **ChatGPT** e **Midjourney**, focado em engenharia de prompt, estruturação de conteúdo e design visual avançado.
+## Projetos em destaque
 
-## 🗂️ Categorias e Frentes do Projeto
+| Projeto | Escopo técnico | Acesso |
+|---|---|---|
+| Governança da Qualidade 4.0 | Qualidade preditiva, governança de processos, integridade, rastreabilidade e Quality Gates | [Repositório](https://github.com/Rafael-TOZATO/governanca-qualidade-4.0) |
+| Tozato AI Core | Hub de engenharia, validações técnicas e assistente com arquitetura híbrida Next.js, TypeScript e inferência local Ollama | [Repositório](https://github.com/Rafael-TOZATO/tozato-ai-core) · [Aplicação](https://tozato-ai-core.vercel.app/) |
+| Atlas Sales Intelligence | Inteligência comercial orientada a dados e apoio analítico à tomada de decisão, no ecossistema Agensi.io | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| Aurora BI | Exploração analítica, dashboards e comunicação visual de indicadores | [Repositório](https://github.com/Rafael-TOZATO/aurora-bi-dio) |
+| Pipeline de Pagamentos | PostgreSQL/Neon, CDC com Debezium, Avro, Kafka e Flink SQL para processamento e análise de fraude | [Repositório](https://github.com/Rafael-TOZATO/pipeline-pagamentos) |
+| Cobranças Inteligentes | Workflow n8n com Google Sheets, regras de elegibilidade, Gmail e atualização de status | [Repositório](https://github.com/Rafael-TOZATO/n8n-cobrancas-inteligentes) |
+| Dashboard Analítico Financeiro | Painel executivo para indicadores financeiros | [Repositório](https://github.com/Rafael-TOZATO/dashboard-analitico-financeiro-dio) |
+| ATS Resume Generator | Aplicação web para análise e otimização de currículos para sistemas ATS | [Repositório](https://github.com/Rafael-TOZATO/ats-resume-generator-dio) |
+| Análise de Vendas & Financials | Relatório gerencial com indicadores de desempenho comercial | [Repositório](https://github.com/Rafael-TOZATO/analise-de-vendas-financials-power-bi) |
+| Financial Sample · Star Schema | Modelagem dimensional, Power Query e calendário DAX | [Repositório](https://github.com/Rafael-TOZATO/projeto-financial-sample-powerbi) |
+| Design Patterns · Java & Spring | Padrões GoF e laboratórios de engenharia de software | [Repositório](https://github.com/Rafael-TOZATO/lab-padroes-projeto-java-spring) |
+| Recomendação com Neo4j | Modelagem de grafos e consultas Cypher | [Repositório](https://github.com/Rafael-TOZATO/recomendacao-musicas-neo4j) |
+| Geo Explorer | Aplicação web para exploração geográfica | [Repositório](https://github.com/Rafael-TOZATO/geo-explorer) |
 
-* **Engenharia de Prompt:** formulação, refinamento e iteração de instruções para extração de respostas consistentes.
-* **Estruturação de Conteúdo:** organização lógica da narrativa, tópicos e capítulos do material editorial.
-* **Design Visual:** concepção de estética e peças visuais alinhadas ao tema do e-book.
+## Ecossistema e perfis
 
-## 🛠️ Ferramentas e Fluxo de Produção
+- **Hub profissional:** https://rafael-tozato-hub.vercel.app/
+- **Aplicações Tozato AI:** https://tozato-ai-core.vercel.app/
+- **Currículo executivo:** https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Curriculo_Rafael_Ornelas_Tozato_Executivo.pdf
+- **GitHub:** https://github.com/Rafael-TOZATO
+- **LinkedIn:** https://www.linkedin.com/in/rafaeltozato81
+- **Agensi.io:** https://www.agensi.io/creators/rafael-ornelas-tozato
+- **Medium:** https://medium.com/@ornelas.tozato
+- **DEV Community:** https://dev.to/rafaeltozato
+- **Microsoft Learn:** https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
+- **E-mail:** ornelas.tozato@gmail.com
 
-* **ChatGPT:** apoio à ideação, estruturação de conteúdo e engenharia de prompt.
-* **Midjourney:** geração e exploração de elementos visuais do projeto.
-* **Git e GitHub:** versionamento e manutenção dos artefatos do repositório.
+## Stack e práticas
 
-## 🛡️ Governança e Qualidade
+Next.js · React · TypeScript · Python · Power BI · SQL · Neo4j · n8n · Kafka · Flink SQL · Ollama · GitHub Actions · Vercel.
 
-* **Integridade do Repositório:** proteção de branch ativa para preservar a estabilidade da base principal e o histórico das alterações.
+O desenvolvimento prioriza rastreabilidade, documentação, qualidade de código, controles de segurança, acessibilidade, responsividade e respeito a `prefers-reduced-motion`.
 
 ---
-
-<p align="center">
-  <b>Rafael Ornelas Tozato</b><br>
-  Engenharia Química | Garantia da Qualidade | Governança 4.0
-</p>
-
-## 📬 CONTATOS E PERFIS
-
-💻 **PROJECTS & PORTFOLIOS**
-* **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
-* **H-Folio Professional:**<br>https://h-folio-l0.vercel.app
-
-🧩 **AGENSI.IO**
-* **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
-
-🐙 **CODES & REPOSITORIES**
-* **GitHub:**<br>https://github.com/Rafael-TOZATO
-
-✍️ **ARTICLES & PUBLICATIONS**
-* **Medium:**<br>https://medium.com/@ornelas.tozato
-* **DEV Community:**<br>https://dev.to/rafaeltozato
-
-🪟 **MICROSOFT LEARN**
-* **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
-
-💼 **LINKEDIN**
-* **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
-
-📬 **CONTACT**
-* **E-mail:**<br>ornelas.tozato@gmail.com
+<p align="center"><strong>Rafael Ornelas Tozato</strong><br>Qualidade Industrial · Governança 4.0 · Engenharia de Software · Dados · IA aplicada</p>

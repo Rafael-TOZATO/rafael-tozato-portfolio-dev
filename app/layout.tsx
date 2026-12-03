@@ -30,7 +30,6 @@ export const metadata: Metadata = {
   manifest: '/manifest.json',
   icons: {
     icon: '/banner-portfolio-retrospectiva.png',
-    apple: '/apple-icon.png',
   },
   openGraph: {
     type: 'website',

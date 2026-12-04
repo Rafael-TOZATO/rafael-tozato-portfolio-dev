@@ -3,6 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 const siteUrl = 'https://rafael-tozato-hub.vercel.app'
+const socialImage =
+  'https://raw.githubusercontent.com/Rafael-TOZATO/rafael-tozato-portfolio-dev/main/banner-portfolio.jpg'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -11,7 +13,8 @@ export const metadata: Metadata = {
     template: '%s | Rafael Tozato',
   },
   applicationName: 'Rafael Tozato | Hub Profissional',
-  description: 'Hub profissional de Rafael Ornelas Tozato: Garantia da Qualidade, Qualidade Industrial 4.0, Governança 4.0, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
+  description:
+    'Hub profissional de Rafael Ornelas Tozato: Garantia da Qualidade, Qualidade Industrial 4.0, Governança 4.0, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
   keywords: [
     'Rafael Tozato',
     'Garantia da Qualidade',
@@ -31,18 +34,35 @@ export const metadata: Metadata = {
   icons: {
     icon: '/banner-portfolio-retrospectiva.png',
   },
+  alternates: {
+    canonical: siteUrl,
+  },
   openGraph: {
     type: 'website',
     locale: 'pt_BR',
     url: siteUrl,
     siteName: 'Rafael Tozato | Hub Profissional',
     title: 'Rafael Tozato | Hub Profissional',
-    description: 'Qualidade Industrial 4.0, Governança, Engenharia de Software, Dados e IA aplicada.',
+    description:
+      'Hub profissional de Qualidade Industrial 4.0, Garantia da Qualidade, Governança 4.0, Engenharia de Software, Dados, BI e IA aplicada.',
+    images: [
+      {
+        url: socialImage,
+        alt: 'Rafael Tozato | Hub Profissional — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Rafael Tozato | Hub Profissional',
-    description: 'Hub profissional de Qualidade 4.0, Governança, Software, Dados e IA aplicada.',
+    description:
+      'Hub profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
+    images: [
+      {
+        url: socialImage,
+        alt: 'Rafael Tozato | Hub Profissional — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
+      },
+    ],
   },
   robots: { index: true, follow: true },
 }

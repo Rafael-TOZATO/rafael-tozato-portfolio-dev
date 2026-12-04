@@ -45,7 +45,7 @@ export const metadata: Metadata = {
       'Hub profissional de Qualidade Industrial 4.0, Garantia da Qualidade, Governança 4.0, Engenharia de Software, Dados, BI e IA aplicada.',
     images: [
       {
-        url: 'https://rafael-tozato-hub.vercel.app/1795836704576.gif',
+        url: 'https://rafael-tozato-hub.vercel.app/1796274387476.gif',
         width: 1200,
         height: 630,
         type: 'image/gif',
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
       'Hub profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
     images: [
       {
-        url: 'https://rafael-tozato-hub.vercel.app/1795836704576.gif',
+        url: 'https://rafael-tozato-hub.vercel.app/1796274387476.gif',
         width: 1200,
         height: 630,
         type: 'image/gif',

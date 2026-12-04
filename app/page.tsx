@@ -118,6 +118,31 @@ const projects: Project[] = [
   },
 ]
 
+const cybersecurityProjects: Project[] = [
+  {
+    category: 'AGENTES DE IA · APPSEC · DIO',
+    title: 'DIO Agent',
+    description: 'Agente de inteligência artificial para apoio aos estudos, com foco em segurança de aplicações, análise de vulnerabilidades e aprendizagem orientada por práticas de segurança defensiva.',
+    github: 'https://github.com/Rafael-TOZATO/dio-agent',
+    tags: ['Agentes de IA', 'AppSec', 'MITRE ATT&CK', 'Python'],
+    featured: true,
+  },
+  {
+    category: 'BLUE TEAM · ANÁLISE DE MALWARE',
+    title: 'Laboratório Python · Ransomware e Keylogger',
+    description: 'Laboratório educacional em ambiente isolado para estudar o comportamento de ameaças, criptografia e captura de eventos, com ênfase em análise, detecção e medidas de mitigação defensiva.',
+    github: 'https://github.com/Rafael-TOZATO/lab-malware-python-ransomware-keylogger-dio',
+    tags: ['Python', 'Blue Team', 'Análise de Malware', 'Fernet'],
+  },
+  {
+    category: 'SEGURANÇA DE ACESSO · KALI LINUX',
+    title: 'Laboratório Medusa · Kali Linux',
+    description: 'Laboratório controlado de avaliação da resistência de autenticação em serviços, com validação de acesso e documentação de controles de mitigação e defesa.',
+    github: 'https://github.com/Rafael-TOZATO/lab-brute-force-medusa-kali-dio',
+    tags: ['Kali Linux', 'Medusa', 'Autenticação', 'Mitigação'],
+  },
+]
+
 const quickLinks = [
   { label: 'Currículo executivo', href: 'https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Curriculo_Rafael_Ornelas_Tozato_Executivo.pdf', kind: 'primary' },
   { label: 'Tozato AI Core', href: 'https://tozato-ai-core.vercel.app/', kind: 'primary' },
@@ -164,6 +189,7 @@ export default function Page() {
         <nav aria-label="Navegação principal">
           <a href="#perfil">Perfil</a>
           <a href="#projetos">Projetos</a>
+          <a href="#ciberseguranca">Cibersegurança</a>
           <a href="#contato">Contato</a>
         </nav>
       </header>
@@ -202,6 +228,15 @@ export default function Page() {
         </div>
         <p className="section-intro">Projetos selecionados por relevância técnica e aderência às frentes de qualidade, governança, desenvolvimento, automação, dados e IA.</p>
         <div className="project-grid featured-grid">{projects.map((project) => <ProjectCard key={project.title} project={project} />)}</div>
+      </section>
+
+      <section id="ciberseguranca" className="projects-section">
+        <div className="section-heading">
+          <div><p className="eyebrow">SEGURANÇA · AGENTES · LABORATÓRIOS</p><h2>Cibersegurança e Agentes</h2></div>
+          <span>Laboratórios técnicos / 2026</span>
+        </div>
+        <p className="section-intro">Agentes de IA e laboratórios educacionais de segurança cibernética, com ênfase em análise de vulnerabilidades, práticas controladas e estratégias defensivas.</p>
+        <div className="project-grid featured-grid">{cybersecurityProjects.map((project) => <ProjectCard key={project.title} project={project} />)}</div>
       </section>
 
       <footer id="contato" className="site-footer">

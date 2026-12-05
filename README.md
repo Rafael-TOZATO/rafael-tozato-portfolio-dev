@@ -32,19 +32,30 @@ Hub central de projetos, aplicações e entregas profissionais. A curadoria cone
 | Design Patterns · Java & Spring | Padrões GoF e laboratórios de engenharia de software | [Repositório](https://github.com/Rafael-TOZATO/lab-padroes-projeto-java-spring) |
 | Recomendação com Neo4j | Modelagem de grafos e consultas Cypher | [Repositório](https://github.com/Rafael-TOZATO/recomendacao-musicas-neo4j) |
 | Geo Explorer | Aplicação web para exploração geográfica | [Repositório](https://github.com/Rafael-TOZATO/geo-explorer) |
+## 📬 CONTATOS E PERFIS
 
-## Ecossistema e perfis
+💻 **PROJECTS & PORTFOLIOS**
+- **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
+- **Rafael Tozato | Hub Profissional:**<br>https://rafael-tozato-hub.vercel.app
 
-- **Hub profissional:** https://rafael-tozato-hub.vercel.app/
-- **Aplicações Tozato AI:** https://tozato-ai-core.vercel.app/
-- **Currículo executivo:** https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Curriculo_Rafael_Ornelas_Tozato_Executivo.pdf
-- **GitHub:** https://github.com/Rafael-TOZATO
-- **LinkedIn:** https://www.linkedin.com/in/rafaeltozato81
-- **Agensi.io:** https://www.agensi.io/creators/rafael-ornelas-tozato
-- **Medium:** https://medium.com/@ornelas.tozato
-- **DEV Community:** https://dev.to/rafaeltozato
-- **Microsoft Learn:** https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
-- **E-mail:** ornelas.tozato@gmail.com
+🧩 **AGENSI.IO**
+- **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
+
+🐙 **CODES & REPOSITORIES**
+- **GitHub:**<br>https://github.com/Rafael-TOZATO
+
+✍️ **ARTICLES & PUBLICATIONS**
+- **Medium:**<br>https://medium.com/@ornelas.tozato
+- **DEV Community:**<br>https://dev.to/rafaeltozato
+
+🪟 **MICROSOFT LEARN**
+- **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
+
+💼 **LINKEDIN**
+- **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
+
+📬 **CONTACT**
+- **E-mail:**<br>ornelas.tozato@gmail.com
 
 ## Stack e práticas
 
@@ -52,5 +63,4 @@ Next.js · React · TypeScript · Python · Power BI · SQL · Neo4j · n8n · K
 
 O desenvolvimento prioriza rastreabilidade, documentação, qualidade de código, controles de segurança, acessibilidade, responsividade e respeito a `prefers-reduced-motion`.
 
----
 <p align="center"><strong>Rafael Ornelas Tozato</strong><br>Qualidade Industrial · Governança 4.0 · Engenharia de Software · Dados · IA aplicada</p>
